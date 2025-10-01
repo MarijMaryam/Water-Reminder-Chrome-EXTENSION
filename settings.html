@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HydroReminder Settings</title>
+  <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>HydroReminder Settings</h1>
+      <p>Customize your hydration tracking experience</p>
+    </header>
+    
+    <main>
+      <form id="settings-form">
+        <div class="setting-group">
+          <label for="daily-goal">Daily Water Goal (ml)</label>
+          <input type="number" id="daily-goal" min="500" max="5000" step="100" value="2000">
+        </div>
+        
+        <div class="setting-group">
+          <label for="reminder-interval">Reminder Interval (minutes)</label>
+          <select id="reminder-interval">
+            <option value="0">Disabled</option>
+            <option value="5">Every 5 minutes</option>
+            <option value="10">Every 10 minutes</option>
+            <option value="30">Every 30 minutes</option>
+            <option value="60" selected>Every hour</option>
+            <option value="90">Every 1.5 hours</option>
+            <option value="120">Every 2 hours</option>
+            <option value="180">Every 3 hours</option>
+          </select>
+        </div>
+        
+        <div class="setting-group">
+          <label for="start-time">Reminder Start Time</label>
+          <input type="time" id="start-time" value="09:00">
+        </div>
+        
+        <div class="setting-group">
+          <label for="end-time">Reminder End Time</label>
+          <input type="time" id="end-time" value="18:00">
+        </div>
+        
+        <div class="setting-group">
+          <label for="measurement-unit">Measurement Unit</label>
+          <select id="measurement-unit">
+            <option value="ml" selected>Milliliters (ml)</option>
+            <option value="oz">Fluid Ounces (oz)</option>
+            <option value="cup">Cups</option>
+          </select>
+        </div>
+        
+        <div class="setting-group checkbox-group">
+          <label class="checkbox-container">
+            <input type="checkbox" id="notifications-enabled" checked>
+            <span class="checkmark"></span>
+            Enable Notifications
+          </label>
+        </div>
+        
+        <div class="setting-group checkbox-group">
+          <label class="checkbox-container">
+            <input type="checkbox" id="sound-notifications-enabled" checked>
+            <span class="checkmark"></span>
+            Enable Sound Notifications
+          </label>
+        </div>
+        
+        <div class="setting-group">
+          <button type="button" id="view-history" class="secondary">View Water History</button>
+        </div>
+        
+        <div class="actions">
+          <button type="button" id="reset-data" class="secondary">Reset All Data</button>
+          <button type="submit" id="save-settings">Save Settings</button>
+        </div>
+      </form>
+    </main>
+    <footer class="settings-footer">
+      <div class="footer-text">Created by Marij Maryam</div>
+    </footer>
+  </div>
+  
+  <script src="settings.js"></script>
+</body>
+</html>

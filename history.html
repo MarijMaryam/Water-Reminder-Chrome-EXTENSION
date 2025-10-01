@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Water History - HydroReminder</title>
+  <link rel="stylesheet" href="settings.css">
+  <style>
+    .history-container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    
+    .history-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    
+    .history-header h1 {
+      margin: 0;
+    }
+    
+    .back-button {
+      background-color: #4a90e2;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    
+    .back-button:hover {
+      background-color: #357ae8;
+    }
+    
+    .history-stats {
+      display: flex;
+      justify-content: space-around;
+      background-color: #f8f9fa;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    
+    .stat-item {
+      text-align: center;
+    }
+    
+    .stat-value {
+      font-size: 24px;
+      font-weight: bold;
+      color: #4a90e2;
+    }
+    
+    .stat-label {
+      font-size: 14px;
+      color: #666;
+    }
+    
+    .history-list {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    
+    .history-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 15px 20px;
+      border-bottom: 1px solid #eee;
+    }
+    
+    .history-item:last-child {
+      border-bottom: none;
+    }
+    
+    .history-date {
+      font-weight: 500;
+    }
+    
+    .history-amount {
+      font-weight: bold;
+      color: #4a90e2;
+    }
+    
+    .no-history {
+      text-align: center;
+      padding: 40px;
+      color: #666;
+    }
+    
+    .date-group {
+      margin-bottom: 20px;
+    }
+    
+    .date-header {
+      background-color: #f1f8ff;
+      padding: 10px 20px;
+      font-weight: bold;
+      border-left: 4px solid #4a90e2;
+    }
+  </style>
+</head>
+<body>
+  <div class="history-container">
+    <div class="history-header">
+      <h1>Water History</h1>
+      <button id="back-button" class="back-button">Back to Settings</button>
+    </div>
+    
+    <div class="history-stats">
+      <div class="stat-item">
+        <div class="stat-value" id="total-logs">0</div>
+        <div class="stat-label">Total Logs</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value" id="total-amount">0 ml</div>
+        <div class="stat-label">Total Consumed</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value" id="avg-daily">0 ml</div>
+        <div class="stat-label">Avg Daily</div>
+      </div>
+    </div>
+    
+    <div class="history-list" id="history-list">
+      <div class="no-history" id="no-history-message">
+        No water consumption history found.
+      </div>
+    </div>
+  </div>
+  
+  <script src="history.js"></script>
+</body>
+</html>
